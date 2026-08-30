@@ -1,0 +1,1990 @@
+[
+  {
+    "query": "Hello",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the capital of France?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Weather in New York",
+    "complexity_score": 1
+  },
+  {
+    "query": "Define 'apple'",
+    "complexity_score": 1
+  },
+  {
+    "query": "How are you?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 10 + 5?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Tell me a joke.",
+    "complexity_score": 1
+  },
+  {
+    "query": "What color is the sky?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Who is the current President of the USA?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a dog?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What time is it?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Search for 'cats'",
+    "complexity_score": 1
+  },
+  {
+    "query": "Thank you",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is pi?",
+    "complexity_score": 1
+  },
+  {
+    "query": "List three common fruits.",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the largest ocean?",
+    "complexity_score": 1
+  },
+  {
+    "query": "When is Christmas?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Who wrote 'Romeo and Juliet'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a car?",
+    "complexity_score": 1
+  },
+  {
+    "query": "How old is the Earth (approximately)?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the opposite of 'hot'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the shortest month?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a computer?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Who founded Microsoft?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the square root of 9?",
+    "complexity_score": 1
+  },
+  {
+    "query": "How many days in a week?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Name a primary color.",
+    "complexity_score": 1
+  },
+  {
+    "query": "What sound does a cow make?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Where is the Eiffel Tower?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is an atom?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the sun?",
+    "complexity_score": 1
+  },
+  {
+    "query": "How many fingers do humans typically have?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'book'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "Who painted the Mona Lisa?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the internet?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a volcano?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the fastest animal?",
+    "complexity_score": 1
+  },
+  {
+    "query": "How many wheels on a bicycle?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'tree'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the moon?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'river'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 'music'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 'love'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'cloud'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'mountain'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'planet'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 'energy'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 'water'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is a 'bird'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is 'food'?",
+    "complexity_score": 1
+  },
+  {
+    "query": "What is the highest mountain in the world?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who invented the telephone?",
+    "complexity_score": 2
+  },
+  {
+    "query": "How many continents are there?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the process of photosynthesis?",
+    "complexity_score": 2
+  },
+  {
+    "query": "When did the first human land on the moon?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Convert 25 degrees Celsius to Fahrenheit.",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the largest country by land area?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Explain what a rainbow is.",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the main function of the heart?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Name the four seasons.",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the speed of light?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who discovered gravity?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the smallest prime number?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the currency of Japan?",
+    "complexity_score": 2
+  },
+  {
+    "query": "List the planets in our solar system in order from the sun.",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the chemical symbol for water?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the capital of Australia?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who wrote 'To Kill a Mockingbird'?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the longest river in the world?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the deepest ocean trench?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Explain the concept of 'democracy' simply.",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the approximate population of the world?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What are the three states of matter?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who was Albert Einstein?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the biggest mammal?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is a solar eclipse?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What are vitamins good for?",
+    "complexity_score": 2
+  },
+  {
+    "query": "How does a seed grow into a plant?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the national animal of India?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What year did the Titanic sink?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the largest desert in the world?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Explain what a calorie is.",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who invented the World Wide Web?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the main ingredient in bread?",
+    "complexity_score": 2
+  },
+  {
+    "query": "How many bones are in the adult human body?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the capital of Canada?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the primary gas in Earth's atmosphere?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the lifespan of a dog?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the difference between a fruit and a vegetable?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What are the colors of the Olympic rings?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the hottest planet in our solar system?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the purpose of the internet?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the average temperature of the human body?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who wrote 'Harry Potter'?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is a tsunami?",
+    "complexity_score": 2
+  },
+  {
+    "query": "How do bees make honey?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the main export of Saudi Arabia?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the largest organ in the human body?",
+    "complexity_score": 2
+  },
+  {
+    "query": "What is the process of evaporation?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Who discovered penicillin?",
+    "complexity_score": 2
+  },
+  {
+    "query": "Explain the concept of supply and demand with a simple example.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Compare and contrast living in a city vs. the countryside.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the main causes and effects of global warming?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the basic components and function of a car engine.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the plot of 'Romeo and Juliet' in a few sentences.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the key benefits of regular exercise for mental health?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the difference between a monarch and a president.",
+    "complexity_score": 3
+  },
+  {
+    "query": "How does a microwave oven heat food?",
+    "complexity_score": 3
+  },
+  {
+    "query": "List five historical events that significantly changed the world.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the basic structure of a plant cell.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the pros and cons of using social media?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain how a computer's CPU works at a very high level.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Compare the advantages of reading physical books versus e-books.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What is the importance of biodiversity in an ecosystem?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the concept of 'democracy' and its core principles.",
+    "complexity_score": 3
+  },
+  {
+    "query": "How does a vaccine work to prevent disease?",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the main types of renewable energy sources?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the water cycle and its stages.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Who was Nelson Mandela and what was his impact?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the basic rules of chess.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the common causes of inflation?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Compare the lifestyles of ancient Egyptians and Romans.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the process of photosynthesis in more detail.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the major differences between a smartphone and a laptop?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the history of space exploration in a paragraph.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the concept of 'nutrients' and why they are important for the human body.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What is the significance of the invention of the printing press?",
+    "complexity_score": 3
+  },
+  {
+    "query": "How do airplanes fly? Explain the basic principles.",
+    "complexity_score": 3
+  },
+  {
+    "query": "List three environmental problems facing the world today.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the basic functions of the human brain.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the advantages and disadvantages of online shopping?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the concept of a 'black hole' for a general audience.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Compare two different types of weather phenomena (e.g., hurricane vs. tornado).",
+    "complexity_score": 3
+  },
+  {
+    "query": "What is the historical context of the American Civil War?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the basic plot of 'Hamlet'.",
+    "complexity_score": 3
+  },
+  {
+    "query": "How do plants convert sunlight into energy?",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the main components of a healthy diet?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the life cycle of a frog.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the concept of 'gravity' in more detail.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the different types of governments?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Compare classical music and modern pop music.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Describe the process of making bread from scratch.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the benefits of learning a new language?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain the basic principles of photography.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What is the role of the United Nations?",
+    "complexity_score": 3
+  },
+  {
+    "query": "How do migratory birds navigate?",
+    "complexity_score": 3
+  },
+  {
+    "query": "What are the characteristics of a desert biome?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the plot of 'The Lord of the Rings' in three sentences.",
+    "complexity_score": 3
+  },
+  {
+    "query": "What is the significance of the Rosetta Stone?",
+    "complexity_score": 3
+  },
+  {
+    "query": "Explain how a pendulum clock works.",
+    "complexity_score": 3
+  },
+  {
+    "query": "Summarize the key arguments of Darwin's theory of evolution.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'artificial intelligence' and its main subfields.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the ethical considerations surrounding genetic engineering?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the process of designing a user interface for a mobile app.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Given a scenario where a company's product sales are declining, what initial steps would you take to investigate the problem?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a short paragraph explaining the importance of cybersecurity in today's digital world.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the primary differences between supervised and unsupervised machine learning?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'blockchain' technology and its potential uses beyond cryptocurrency.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Compare and contrast the political systems of a democracy and an authoritarian state.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the main events and impact of the Industrial Revolution.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the scientific method and explain each of its steps.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the challenges in transitioning to a fully renewable energy grid?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the basic principles of object-oriented programming (OOP).",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a Python script that takes a list of numbers and returns their average.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Discuss the impact of social media on mental health, considering both positive and negative aspects.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What is the role of the central bank in managing a country's economy?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the process of developing a new pharmaceutical drug.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the arguments for and against vegetarianism.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'virtual reality' and how it differs from 'augmented reality'.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the key factors to consider when starting a small business?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a basic HTML structure for a simple webpage with a header, navigation, main content, and footer.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Discuss the ethical implications of using facial recognition technology in public spaces.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'supply chain management' and its importance.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the different types of memory in a computer (RAM, ROM, Cache) and their functions?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the core beliefs of Stoicism.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the process of photosynthesis in a way that highlights its importance for all life on Earth.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the major challenges in addressing global plastic pollution?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the difference between a compiled and an interpreted programming language.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a simple CSS rule to center a div horizontally.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Discuss the importance of critical thinking in analyzing news and information.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What is the role of inflammation in the human body?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the process of how a bill becomes law in a democratic system.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the plot of 'The Great Gatsby' and its social commentary.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'dark matter' and 'dark energy'.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the benefits of adopting a circular economy model?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a JavaScript function that checks if a given number is even or odd.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Discuss the impact of the internet on traditional forms of media.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'supply chain resilience'.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the main types of cloud computing services (IaaS, PaaS, SaaS)?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the main themes of George Orwell's '1984'.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the challenges and opportunities of urban farming.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What are the ethical considerations of using AI in warfare?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the basics of how a search engine works.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a SQL query to retrieve all products costing more than $50 from a 'products' table.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Discuss the impact of climate change on coastal regions.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'cognitive bias' and provide an example.",
+    "complexity_score": 4
+  },
+  {
+    "query": "What is the role of enzymes in biological processes?",
+    "complexity_score": 4
+  },
+  {
+    "query": "Describe the process of fermentation in food production.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Summarize the arguments for and against space colonization.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Explain the concept of 'quantum entanglement' in simple terms.",
+    "complexity_score": 4
+  },
+  {
+    "query": "Write a Python function that takes a list of strings and returns a new list containing only strings with more than 5 characters.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the difference between a 'process' and a 'thread' in operating systems.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Debug the following JavaScript code: `for (var i = 0; i < 5; i++) { setTimeout(function() { console.log(i); }, 1000); }` and explain why it behaves unexpectedly.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Design a basic algorithm for determining if a given year is a leap year.",
+    "complexity_score": 5
+  },
+  {
+    "query": "If a train travels at 60 mph for 2 hours, then slows to 40 mph for another 3 hours, what is its average speed over the entire journey?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Discuss the challenges of implementing renewable energy sources on a large scale.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'data structures' and give examples of two common ones.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a SQL query to join two tables, 'orders' and 'customers', and retrieve customer names along with their order IDs.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Describe the main principles of 'Agile software development'.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the security implications of using public Wi-Fi networks?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Analyze a simple business scenario: A new competitor enters the market. What strategies can an existing company use to respond?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'recursion' in programming and provide a simple recursive function example (e.g., factorial).",
+    "complexity_score": 5
+  },
+  {
+    "query": "Given a list of numbers, write a Python function to find the second largest number.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What is the role of machine learning in personalized recommendations?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Discuss the philosophical arguments for and against free will.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'Big O notation' for analyzing algorithm efficiency.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a JavaScript program that prompts the user for a number and then prints a multiplication table for that number up to 10.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Describe the challenges of maintaining data privacy in the age of big data.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the key differences between HTTP and HTTPS?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Analyze the potential impact of climate change on food security in developing nations.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'entropy' in thermodynamics and its broader implications.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a Python script to check if a given string is a palindrome.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the advantages and disadvantages of using cloud storage over local storage?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Describe the main components of a computer network (routers, switches, etc.) and their roles.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Discuss the ethics of using AI in the criminal justice system.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the difference between 'authentication' and 'authorization' in security.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Given an array of integers, write a function to find the sum of all positive numbers.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the common strategies for managing project risks?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Analyze a historical event from multiple perspectives (e.g., the American Revolution from British and American viewpoints).",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'virtual memory' in operating systems.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a SQL query to count the number of orders for each customer.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Describe the general process of how a search engine ranks websites.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the key principles of 'user-centered design'?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Discuss the economic impacts of automation on employment.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'scope' in programming (e.g., global vs. local scope).",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a simple Python class representing a 'Book' with title, author, and publication year attributes.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the main components of the 'Internet of Things' (IoT)?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Analyze a simple marketing campaign and suggest improvements.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'cloud elasticity' and 'scalability'.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Given a string, write a function to count the number of vowels in it.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Describe the basic architecture of the World Wide Web.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What are the ethical considerations in the development of AI for medical diagnosis?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the 'waterfall model' in software development and its alternatives.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a JavaScript function that capitalizes the first letter of each word in a sentence.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Discuss the pros and cons of different educational approaches (e.g., traditional vs. Montessori).",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the concept of 'load balancing' in web servers.",
+    "complexity_score": 5
+  },
+  {
+    "query": "What is the 'CAPTCHA' and why is it used?",
+    "complexity_score": 5
+  },
+  {
+    "query": "Analyze the impact of social media on privacy.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Explain the 'Pareto Principle' (80/20 rule) and its applications.",
+    "complexity_score": 5
+  },
+  {
+    "query": "Write a Python function to implement the Bubble Sort algorithm for a list of integers.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Design a simple database schema for a library system, including tables for books, authors, and borrowers.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the ethical implications of deepfake technology and potential regulatory challenges.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'concurrency' and 'parallelism' in computing, providing examples.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Given a set of performance metrics for a web application (e.g., latency, throughput, error rate), analyze what they indicate and suggest potential areas for improvement.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a JavaScript function that checks if a given string is an anagram of another string.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Describe the main principles of functional programming and how they differ from OOP.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the challenges of developing AI systems that exhibit 'common sense' reasoning?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Design a marketing strategy for a new eco-friendly product targeting young adults.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the 'CAP theorem' in distributed systems and its implications for database design.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a Python program that simulates a simple dice roll game for two players.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the economic and social impacts of globalization.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Describe the architecture of a typical client-server web application.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the considerations for designing an accessible website for users with disabilities?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Analyze the historical development of human rights and their ongoing challenges.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'event delegation' in JavaScript.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Implement a simple 'to-do list' application logic using JavaScript (add, remove, mark complete).",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the advantages and disadvantages of different types of database models (relational, document, graph).",
+    "complexity_score": 6
+  },
+  {
+    "query": "What is the 'Internet Protocol (IP)' and how does it facilitate communication?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Critique the arguments for and against nuclear power as an energy source.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'unit testing' in software development and why it's important.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a Python script that reads a CSV file and calculates the average of a specific column.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Design a system for managing user authentication and authorization for a web application.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the challenges in building truly unbiased AI models?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the philosophical implications of living in a simulated reality.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the 'Observer Pattern' in software design.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a SQL query to find customers who have placed more than 5 orders.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Describe the main components and workflow of a typical CI/CD pipeline.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the principles of good API design?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Analyze the potential impact of a major technological breakthrough (e.g., fusion power) on global politics and economy.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'closures' in JavaScript and provide an example.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Implement a basic binary search algorithm in Python.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the ethical responsibilities of AI developers.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What is the difference between synchronous and asynchronous programming?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Design a simple notification system for a mobile application.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'containerization' using Docker as an example.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a JavaScript program that converts a Roman numeral string to an integer.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Critique the concept of 'technological singularity'.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Describe the architecture of a content delivery network (CDN).",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the key elements of a comprehensive disaster recovery plan for an IT system?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Analyze the impact of automation on the future of work.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'dynamic programming' with a simple example like the Fibonacci sequence.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a Python script to find all prime numbers up to a given limit.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Discuss the pros and cons of microservices architecture vs. monolithic architecture.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the security implications of using third-party APIs?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Design a simple recommendation engine based on user ratings.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Explain the concept of 'polymorphism' in object-oriented programming with a practical example.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Implement a basic queue data structure in Python with enqueue and dequeue operations.",
+    "complexity_score": 6
+  },
+  {
+    "query": "Analyze the historical impact of cryptography on national security.",
+    "complexity_score": 6
+  },
+  {
+    "query": "What are the primary differences between TCP and UDP protocols?",
+    "complexity_score": 6
+  },
+  {
+    "query": "Write a JavaScript function that flattens a nested array.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a database schema for a social media platform, considering users, posts, comments, likes, and followers.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the challenges and solutions for building fault-tolerant distributed systems.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'recursion' vs. 'iteration' and when to use each, with examples.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement Dijkstra's algorithm to find the shortest path in a given weighted graph.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Critique the current state of AI ethics and propose frameworks for responsible AI development.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Develop a basic algorithm for a simple game like 'Connect Four' to check for a win condition.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'dependency injection' and its benefits in software design.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a Python program to perform basic sentiment analysis on a short piece of text.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a basic RESTful API for a product catalog, including endpoints for CRUD operations and filtering.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the impact of quantum computing on modern cryptography.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'eventual consistency' in distributed databases.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a JavaScript function to implement a custom `map` function for arrays.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Analyze the trade-offs between different cloud deployment models (public, private, hybrid).",
+    "complexity_score": 7
+  },
+  {
+    "query": "Describe the main principles and components of a blockchain network.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the challenges of data migration when upgrading a legacy system?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the philosophical arguments for and against utilitarianism.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a simple hash table (dictionary/map) from scratch in Python.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a scalable architecture for a real-time chat application for 100,000 concurrent users.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'microservices' architecture and when it's appropriate to use.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a Python script that parses log files and extracts error messages, grouping them by type.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the security vulnerabilities common in web applications (e.g., XSS, SQL injection) and how to mitigate them?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Analyze the economic implications of a global shift to a cashless society.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the 'Producer-Consumer Problem' in concurrency and how to solve it.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a JavaScript program to validate a credit card number using the Luhn algorithm.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the ethical considerations of using AI for surveillance.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a simple web server in Python using a basic socket library.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a strategy for optimizing database queries for performance in a high-traffic application.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'Test-Driven Development (TDD)' and its benefits.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the challenges and solutions for data integration from disparate sources?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a Python function to find the longest common subsequence of two strings.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the impact of climate change on biodiversity and ecosystem services.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Describe the architecture of a typical machine learning pipeline (data ingestion, training, deployment).",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the 'Model-View-Controller (MVC)' design pattern.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a recursive descent parser for simple arithmetic expressions (addition, subtraction).",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a system to detect and prevent DDoS attacks on a web server.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the challenges of natural language understanding for AI?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a SQL query to calculate the running total of sales for each product over time.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the philosophical debate between 'nature' and 'nurture' in human development.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the concept of 'container orchestration' using Kubernetes as an example.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a simple LRU cache in Python.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a robust logging and monitoring system for a distributed application.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the common challenges in scaling a relational database?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Write a JavaScript function to implement a debounce mechanism.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Discuss the ethical implications of 'bias' in AI algorithms.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Explain the 'Gang of Four' design patterns and give an example of one.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a basic web scraper in Python to extract data from a specific website.",
+    "complexity_score": 7
+  },
+  {
+    "query": "Design a strategy for mitigating the risks of a major cybersecurity breach.",
+    "complexity_score": 7
+  },
+  {
+    "query": "What are the implications of the 'right to be forgotten' in data privacy regulations?",
+    "complexity_score": 7
+  },
+  {
+    "query": "Implement a Trie (prefix tree) data structure for efficient string searching in Python.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a highly available and scalable cloud architecture for a global e-commerce platform.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the challenges and opportunities of applying quantum machine learning algorithms.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the concept of 'consensus algorithms' in distributed systems (e.g., Paxos, Raft).",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a program that implements a simple neural network for classifying handwritten digits.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Outline a comprehensive CI/CD pipeline for a multi-service application deployed on Kubernetes.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Derive the time complexity of Quick Sort in average and worst-case scenarios.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a secure authentication and authorization system using JWTs and OAuth 2.0.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a basic ray tracing algorithm to render simple geometric shapes (sphere, plane).",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the ethical considerations and potential societal impacts of widespread brain-computer interfaces.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the concept of 'event sourcing' and 'CQRS' patterns in distributed architecture.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a Python script that uses a natural language processing library to extract entities from text.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a data warehousing solution for a large enterprise, considering data ingestion, ETL, and reporting.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the advanced techniques for optimizing database performance in high-load environments?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a custom memory allocator in C++ with basic allocation and deallocation functions.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the challenges of achieving true interoperability between different blockchain networks.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the principles of 'Zero Trust Security' and how to implement it.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a program that solves the N-Queens problem using backtracking.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a real-time data streaming pipeline using Apache Kafka and Apache Flink/Spark Streaming.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the trade-offs between different consistency models in distributed databases (e.g., strong, eventual, causal)?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a basic graph traversal algorithm (BFS or DFS) with adjacency list representation.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the philosophical arguments for and against objective morality.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the concept of 'federated learning' and its privacy benefits.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a Python script to simulate a genetic algorithm for a simple optimization problem.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a robust logging and monitoring infrastructure for a large-scale cloud-native application.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the common challenges and solutions for managing state in microservices architectures?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a basic interpreter for a simple domain-specific language.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the ethical implications of using predictive policing AI.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the 'Sharding' technique for database scaling.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a program to implement the A* search algorithm for pathfinding on a grid.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a highly available message queue system for asynchronous communication.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the key differences between various types of NoSQL databases (key-value, document, column-family, graph)?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a simple blockchain with proof-of-work consensus.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the role of explainable AI (XAI) in building trust in AI systems.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the 'Actor Model' for concurrent computation.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a Python script that scrapes data from multiple web pages, handles pagination, and stores it in a database.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a recommendation system for a streaming service that handles millions of users and items.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the advanced techniques for securing web APIs?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a basic machine learning model using scikit-learn for a given dataset (e.g., linear regression, classification).",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the societal impact of genetic editing technologies like CRISPR.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the concept of 'Quantum Key Distribution' (QKD).",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a program to simulate a simple particle system with collision detection.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a data lake architecture for an organization with diverse data sources.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the trade-offs in choosing between different message queue technologies (e.g., RabbitMQ, Kafka, AWS SQS)?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Implement a custom HTTP router for a web framework in Python.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Discuss the challenges and potential solutions for managing data governance in a multi-cloud environment.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Explain the 'Distributed Consensus Problem' and its solutions.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Write a program that generates a maze using a recursive backtracking algorithm.",
+    "complexity_score": 8
+  },
+  {
+    "query": "Design a scalable analytics dashboard architecture for real-time insights.",
+    "complexity_score": 8
+  },
+  {
+    "query": "What are the key considerations for building a secure and compliant payment gateway?",
+    "complexity_score": 8
+  },
+  {
+    "query": "Derive the equations of motion for a double pendulum using Lagrangian mechanics.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a global, fault-tolerant, and low-latency distributed database system for petabytes of data.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the philosophical implications of consciousness as an emergent property of complex systems.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a machine learning model from scratch (e.g., a Support Vector Machine or a decision tree) without using high-level libraries.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Propose a comprehensive strategy for securing a critical national infrastructure (e.g., power grid) against advanced cyber threats.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Explain the concept of 'Homomorphic Encryption' and describe its potential applications and current limitations.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program that implements a simplified version of the PageRank algorithm for a given web graph.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a scalable and resilient event-driven architecture for a real-time financial trading platform.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Formulate a mathematical model to predict the spread and containment of a novel infectious disease in a densely populated region.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the ethical and regulatory challenges in developing and deploying autonomous weapons systems.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a 'Concurrent Hash Map' in a language like Java or Go, handling race conditions and synchronization.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a full-stack architecture for a peer-to-peer decentralized application (dApp) using blockchain technology.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Explain the concept of 'Category Theory' and its applications in functional programming.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program that uses genetic programming to evolve simple arithmetic expressions to match a target output.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Propose a strategic plan for a country to achieve energy independence and carbon neutrality by 2050.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the implications of a hypothetical discovery of extraterrestrial intelligence on human society, religion, and science.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a custom garbage collector for a simple programming language runtime.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design an intelligent agent that can play a complex board game (e.g., Chess or Go) using Monte Carlo Tree Search.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Derive the Schr\u00f6dinger equation from fundamental quantum mechanical principles.",
+    "complexity_score": 9
+  },
+  {
+    "query": "What are the challenges and potential solutions for achieving quantum error correction?",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program to implement a 'Proof-of-Stake' consensus mechanism for a simplified blockchain.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a global distributed ledger technology (DLT) system for tracking and verifying supply chain provenance.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the philosophical debate surrounding the 'Hard Problem of Consciousness'.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a basic compiler for a subset of a popular programming language (e.g., C, Python).",
+    "complexity_score": 9
+  },
+  {
+    "query": "Propose an architectural design for a decentralized identity management system.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Explain the 'Curse of Dimensionality' in machine learning and techniques to mitigate it.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program that generates realistic procedural terrains using perlin noise and fractal algorithms.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a highly available, multi-region data replication strategy for a mission-critical financial application.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Formulate a rigorous mathematical proof for the correctness of a specific sorting algorithm.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the ethical considerations of creating and interacting with highly realistic AI companions.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a custom memory management system (heap, stack) for an embedded system.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a robust real-time anomaly detection system for network intrusion prevention.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Explain the concept of 'Zero-Knowledge Proofs' and their cryptographic applications.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program that solves a complex combinatorial optimization problem using simulated annealing.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Propose a geopolitical strategy for managing international relations in an era of advanced AI and autonomous systems.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the theoretical limits of computation and the Church-Turing thesis.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a highly optimized sparse matrix multiplication algorithm.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a scalable data infrastructure for analyzing genomic data at a population scale.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Derive the equations for general relativity from Einstein's field equations.",
+    "complexity_score": 9
+  },
+  {
+    "query": "What are the challenges and breakthroughs required for fusion power to become commercially viable?",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program to simulate a complex ecosystem with multiple interacting species.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design an AI system for personalized drug discovery and development.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Discuss the ethics of geoengineering solutions for climate change.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Explain the concept of 'computational irreducibility' and its implications.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Implement a basic rendering engine that can handle lighting, shading, and texture mapping.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a global sensor network for real-time monitoring of environmental changes and disaster prediction.",
+    "complexity_score": 9
+  },
+  {
+    "query": "What are the fundamental limits of artificial intelligence, as currently understood?",
+    "complexity_score": 9
+  },
+  {
+    "query": "Write a program that performs symbolic differentiation for polynomial expressions.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Design a self-healing, auto-scaling cloud infrastructure for a critical government service.",
+    "complexity_score": 9
+  },
+  {
+    "query": "Formulate a theory of consciousness that integrates neuroscience, philosophy, and information theory.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a comprehensive architecture for an Artificial General Intelligence (AGI) system capable of human-level cognition across diverse tasks.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a unified field theory that reconciles quantum mechanics and general relativity, outlining the core mathematical framework.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a program that can generate an entire, coherent novel in a specified genre, adhering to complex plot points and character arcs.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Propose a design for a fully autonomous, self-replicating robotic factory capable of operating in hostile extraterrestrial environments.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the philosophical and ethical implications of creating sentient digital consciousness and its potential rights.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a quantum algorithm (e.g., Shor's or Grover's) on a simulated quantum computer, explaining each step.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a planetary-scale decentralized autonomous organization (DAO) for global resource management and governance.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a mathematical proof for the Riemann Hypothesis or Goldbach Conjecture.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Speculate on the ultimate fate of the universe, considering multiple cosmological models and the role of intelligent life.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a highly optimized operating system kernel from scratch, focusing on security, performance, and resource management.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a multi-modal AI system that can seamlessly integrate and reason across text, image, audio, and video data.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a new programming paradigm that fundamentally changes how complex software is built, with an illustrative example.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the implications of a post-scarcity economy enabled by advanced automation and AI on human purpose and societal structure.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a full-stack, real-time metaverse platform that supports millions of concurrent users with persistent, interactive virtual worlds.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a secure, quantum-resistant communication protocol for global military and diplomatic exchanges.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a mathematical theory explaining the emergence of life from non-living matter.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Critique the foundational assumptions of current scientific paradigms and propose a radical new framework.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a program that can autonomously explore unknown environments, map them, and learn to perform complex tasks within them.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a self-improving AI system capable of recursively optimizing its own architecture and algorithms.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a theoretical framework for faster-than-light travel, addressing physical paradoxes and engineering challenges.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the philosophical ramifications of time travel and its potential impact on causality and free will.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a full-scale distributed consensus algorithm (e.g., PBFT or ZAB) for a global network with arbitrary Byzantine failures.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design an economic system for a multi-planetary civilization, considering resource allocation, trade, and governance.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a rigorous mathematical proof for P vs NP problem.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Propose a grand unified theory of consciousness that spans biological, artificial, and possibly cosmic forms.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a program that generates a synthetic dataset of highly realistic human faces, indistinguishable from real photos, with diverse expressions and backgrounds.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a next-generation internet architecture that is inherently secure, private, and resilient to censorship and attacks.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a novel approach to solve protein folding problem using advanced AI and quantum simulation.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the ethical imperative of 'alignment' for superintelligent AI and strategies to ensure it.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a fully functional brain-computer interface (BCI) system for thought-to-text conversion and basic motor control in a virtual environment.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a self-sustaining, closed-loop ecosystem for long-duration space missions, including waste recycling and food production.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a new model of cosmology that explains both dark matter and dark energy without exotic particles.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Critique the current understanding of reality from a purely information-theoretic perspective.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a program that simulates the evolution of complex life forms under various environmental pressures.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a global distributed quantum computing network capable of collaborative computation on unprecedented scales.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a theoretical framework for achieving conscious experience in artificial systems.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the societal challenges of transitioning to a transhumanist future with widespread genetic and cybernetic enhancements.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a multi-agent reinforcement learning system to play complex real-time strategy games at a professional level.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design an autonomous system for managing and optimizing a global energy grid in real-time.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a complete mathematical theory of everything, encompassing all fundamental forces and particles.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Speculate on the nature of reality if the universe is a simulation, and how one might detect it.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Write a program to perform real-time, high-fidelity quantum mechanical simulations of molecular interactions for drug discovery.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design a global, secure, and privacy-preserving digital currency system that is resistant to all known forms of attack.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Develop a novel approach to solve the problem of artificial sentience and integrate it ethically into society.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Discuss the ethical implications of reversing human aging and the societal impact of radical longevity.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Implement a full-scale, distributed knowledge graph system capable of reasoning and inference across vast, heterogeneous datasets.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Design an intergalactic communication network capable of transmitting information across vast cosmic distances with minimal latency.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Formulate a mathematical theory for predicting emergent behaviors in complex adaptive systems with high accuracy.",
+    "complexity_score": 10
+  },
+  {
+    "query": "Critique the fundamental assumptions of human intelligence and propose a more generalized framework for intelligence in any form.",
+    "complexity_score": 10
+  }
+]
