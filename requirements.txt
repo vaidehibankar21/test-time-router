@@ -1,0 +1,31 @@
+# Web API
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic>=2.10.0
+python-dotenv==1.0.1
+
+# Cache / Vector Search
+redis==5.0.4
+faiss-cpu==1.13.2
+numpy>=2.0
+
+# ML / Embeddings
+sentence-transformers>=3.0.0
+transformers>=4.46.0
+torch==2.6.0
+datasets>=4.0.0
+scikit-learn>=1.5.2
+
+# LLM SDK
+google-genai>=2.20.0
+
+# Plotting
+matplotlib>=3.9.2
+
+# LangChain (document loading + text splitting only)
+langchain-community>=0.3.27
+langchain-text-splitters>=0.3.8
+
+# Dev / Test
+pytest==8.2.1
+httpx==0.27.0

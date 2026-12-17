@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Generated FAISS indexes
+data/indexes/
+
+# Training checkpoints
+models/classifier/checkpoint-*/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large trained model
+models/classifier/final/model.safetensors
+
+# Python environments and caches
+venv313/
+.mypy_cache/

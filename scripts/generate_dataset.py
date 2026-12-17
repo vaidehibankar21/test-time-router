@@ -81,6 +81,5 @@ def generate_queries_batch():
     print("Dataset saved to:")
     print("data/processed/complexity_dataset.json")
 
-
 if __name__ == "__main__":
     generate_queries_batch()
